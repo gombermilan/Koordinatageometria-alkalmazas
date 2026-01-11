@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/x1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="x1"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/y1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="y1"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/x2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="x2"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/y2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="y2"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/distanceBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pontok távolsága" />
+
+    <Button
+        android:id="@+id/midpointBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Felezőpont" />
+
+    <TextView
+        android:id="@+id/result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:paddingTop="20dp" />
+
+</LinearLayout>
